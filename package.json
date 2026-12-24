@@ -1,0 +1,1 @@
+{"name":"nexproxy","version":"1.0.0","main":"server.js","license":"MIT","scripts":{"start":"node --max-old-space-size=256 server.js","test":"node test.js"},"engines":{"node":">=18"}}
